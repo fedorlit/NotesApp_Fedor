@@ -11,7 +11,11 @@
 
 ## Demo
 
+<div align="center">
+
 https://github.com/user-attachments/assets/bb434adc-655e-4a12-9522-4e832083ea6d
+
+</div>
 
 | Lista de notas | Nueva nota |
 | :---: | :---: |
