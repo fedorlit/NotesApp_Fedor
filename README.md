@@ -17,10 +17,6 @@ https://github.com/user-attachments/assets/bb434adc-655e-4a12-9522-4e832083ea6d
 
 </div>
 
-| Lista de notas | Nueva nota |
-| :---: | :---: |
-| <img src="NotesScreen.jpeg" width="260" alt="Lista de notas"> | <img src="AddNoteScreen.jpeg" width="260" alt="Pantalla para añadir una nota"> |
-
 ## Funciones
 
 - Crear y eliminar notas con título y descripción.
